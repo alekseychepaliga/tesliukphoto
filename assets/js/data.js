@@ -9,7 +9,7 @@
 window.SITE = {
 
   /* Язык по умолчанию: "uk" или "en". Выбор посетителя запоминается. */
-  defaultLang: "uk",
+  defaultLang: "en",
 
   name: "Tesliuk Tetiana",
 
