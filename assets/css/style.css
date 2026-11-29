@@ -439,7 +439,17 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   white-space:nowrap;
 }
 .marq__row{ display:flex; gap:48px; animation:slide 38s linear infinite; }
-.marq span{ font-size:clamp(28px,5vw,74px); font-weight:600; letter-spacing:-.04em; color:var(--fg-faint); }
+.marq span{
+  display:inline-flex; align-items:center; gap:.34em;
+  font-size:clamp(28px,5vw,74px); font-weight:600; letter-spacing:-.04em;
+  color:var(--fg-faint);
+}
+/* знак партнёра не выше самого текста */
+.marq__logo{
+  height:.72em; width:auto; max-width:4.4em;
+  object-fit:contain; flex:none;
+  opacity:.38;
+}
 .marq span em{ font-style:normal; color:var(--fg); }
 @keyframes slide{ to{ transform:translateX(-100%); } }
 

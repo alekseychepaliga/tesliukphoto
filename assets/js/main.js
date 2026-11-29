@@ -364,7 +364,14 @@
   function marquee() {
     var el = $('[data-marquee]');
     if (!el || el.children.length) return;
-    var items = (S.clients || []).map(function (c) { return '<span>' + esc(c) + '</span>'; }).join('');
+    var items = (S.clients || []).map(function (c) {
+      var name = (typeof c === 'string') ? c : c.name;
+      var logo = (typeof c === 'string') ? '' : c.logo;
+      return '<span>' +
+        (logo ? '<img class="marq__logo" src="' + esc(logo) + '" alt="" aria-hidden="true">' : '') +
+        esc(name) +
+      '</span>';
+    }).join('');
     el.innerHTML = '<div class="marq__row">' + items + '</div><div class="marq__row">' + items + '</div>';
   }
 

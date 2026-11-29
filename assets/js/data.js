@@ -122,14 +122,14 @@ window.SITE = {
 
   /* Клиенты в бегущей строке — имена собственные, не переводятся */
   clients: [
-    "Chayka Drift Spot",
-    "Homies Workshop",
-    "Auto Girls Club",
-    "Open Drift UA",
-    "UDC Ukrainian Drift Championship",
-    "Land Rover",
-    "Sarofim",
-    "Toyota"
+    { name: "Chayka Drift Spot",                logo: "images/clients/chayka.svg" },
+    { name: "Homies Workshop",                  logo: "images/clients/homies.svg" },
+    { name: "Auto Girls Club",                  logo: "images/clients/auto-girls-club.svg" },
+    { name: "Open Drift UA",                    logo: "images/clients/open-drift.svg" },
+    { name: "UDC Ukrainian Drift Championship", logo: "images/clients/udc.svg" },
+    { name: "Land Rover",                       logo: "images/clients/land-rover.svg" },
+    { name: "Sarofim",                          logo: "images/clients/sarofim.svg" },
+    { name: "Toyota",                           logo: "images/clients/toyota.svg" }
   ],
 
   /* ==========================================================
