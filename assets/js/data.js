@@ -11,7 +11,7 @@ window.SITE = {
   /* Язык по умолчанию: "uk" или "en". Выбор посетителя запоминается. */
   defaultLang: "en",
 
-  name: "Tesliuk Tetiana",
+  name: "Teslook Tetiana",
 
   contact: {
     phone: "+380 66 597 10 51",
@@ -706,12 +706,12 @@ window.SITE = {
       label: "UA",
 
       titles: {
-        index:   "Tesliuk Tetiana — фотографка · перегони, автомобілі, комерція",
-        about:   "Про мене — Tesliuk Tetiana",
-        contact: "Контакти — Tesliuk Tetiana",
-        project: "Проєкт — Tesliuk Tetiana"
+        index:   "Teslook Tetiana — фотографка · перегони, автомобілі, комерція",
+        about:   "Про мене — Teslook Tetiana",
+        contact: "Контакти — Teslook Tetiana",
+        project: "Проєкт — Teslook Tetiana"
       },
-      description: "Фотографка Тетяна Теслюк. Перегони, автомобільна та комерційна зйомка.",
+      description: "Фотографка Тетяна Teslook. Перегони, автомобільна та комерційна зйомка.",
 
       nav: { work: "Роботи", about: "Про мене", contact: "Контакти", talk: "Напишіть мені" },
 
@@ -730,7 +730,7 @@ window.SITE = {
         services:     "Послуги",
         servicesNum:  "01 — 06",
         about:        "Про мене",
-        aboutSub:     "Тетяна Теслюк — фотографка",
+        aboutSub:     "Тетяна Teslook — фотографка",
         intro:        "Вступ",
         nextProject:  "Наступний проєкт",
         contact:      "Контакти"
@@ -928,12 +928,12 @@ window.SITE = {
       label: "EN",
 
       titles: {
-        index:   "Tesliuk Tetiana — Photographer · Racing, Automotive, Commerce",
-        about:   "About — Tesliuk Tetiana",
-        contact: "Contact — Tesliuk Tetiana",
-        project: "Project — Tesliuk Tetiana"
+        index:   "Teslook Tetiana — Photographer · Racing, Automotive, Commerce",
+        about:   "About — Teslook Tetiana",
+        contact: "Contact — Teslook Tetiana",
+        project: "Project — Teslook Tetiana"
       },
-      description: "Photographer Tetiana Tesliuk. Racing, automotive and commercial work.",
+      description: "Photographer Tetiana Teslook. Racing, automotive and commercial work.",
 
       nav: { work: "Work", about: "About", contact: "Contact", talk: "Let’s talk" },
 
@@ -952,7 +952,7 @@ window.SITE = {
         services:     "Services",
         servicesNum:  "01 — 06",
         about:        "About",
-        aboutSub:     "Tetiana Tesliuk — Photographer",
+        aboutSub:     "Tetiana Teslook — Photographer",
         intro:        "Intro",
         nextProject:  "Next project",
         contact:      "Contact"
