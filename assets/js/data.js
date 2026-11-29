@@ -721,7 +721,7 @@ window.SITE = {
         based: "База — Одеса",
         available: "Працюю по всьому світу",
         scroll: "Гортай",
-        tags: ["01 — Racing", "02 — Automotive", "03 — Auto Commerce", "04 — Car Stories", "05 — Portraits", "06 — Pets"]
+        tags: ["01 — Racing", "02 — Automotive", "03 — Commerce", "04 — Car Stories", "05 — Portraits", "06 — Pets"]
       },
 
       sections: {
@@ -739,12 +739,12 @@ window.SITE = {
       filterAll: "Усі",
       filterEmpty: "Зйомки в цій категорії скоро зʼявляться",
       more2: "Показати ще",
-      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
+      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
 
       services: [
         { title: "Racing",        desc: "Трек, піт-лейн, падок. Репортаж з гоночного вікенду та зйомка для команд і спонсорів." },
         { title: "Automotive",    desc: "Статика і ролінг-шоти. Зйомка автомобілів для дилерів, тюнінг-ательє та приватних власників." },
-        { title: "Auto Commerce", desc: "Комерційна зйомка для брендів: предметка, лукбуки, рекламні кампанії та контент для соцмереж." },
+        { title: "Commerce", desc: "Комерційна зйомка для брендів: предметка, лукбуки, рекламні кампанії та контент для соцмереж." },
         { title: "Car Stories",   desc: "Зйомка власників разом з їхніми машинами — в гаражі, у дворі, на улюбленій дорозі. Живі кадри про те, як люблять своє авто." },
         { title: "Portraits",     desc: "Портретна зйомка в студії та на локації: особисті кадри, портфоліо й контент для соцмереж." },
         { title: "Pets",          desc: "Зйомка тварин — удома, на прогулянці чи в студії. Спокійний темп і багато терпіння." }
@@ -928,7 +928,7 @@ window.SITE = {
       label: "EN",
 
       titles: {
-        index:   "Tesliuk Tetiana — Photographer · Racing, Automotive, Auto Commerce",
+        index:   "Tesliuk Tetiana — Photographer · Racing, Automotive, Commerce",
         about:   "About — Tesliuk Tetiana",
         contact: "Contact — Tesliuk Tetiana",
         project: "Project — Tesliuk Tetiana"
@@ -943,7 +943,7 @@ window.SITE = {
         based: "Based in Odesa",
         available: "Available worldwide",
         scroll: "Scroll",
-        tags: ["01 — Racing", "02 — Automotive", "03 — Auto Commerce", "04 — Car Stories", "05 — Portraits", "06 — Pets"]
+        tags: ["01 — Racing", "02 — Automotive", "03 — Commerce", "04 — Car Stories", "05 — Portraits", "06 — Pets"]
       },
 
       sections: {
@@ -961,12 +961,12 @@ window.SITE = {
       filterAll: "All",
       filterEmpty: "Shoots in this category are coming soon",
       more2: "Show more",
-      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
+      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
 
       services: [
         { title: "Racing",     desc: "Track, pit lane, paddock. Race-weekend reportage and shoots for teams and sponsors." },
         { title: "Automotive", desc: "Static and rolling shots. Cars for dealers, tuning shops and private owners." },
-        { title: "Auto Commerce", desc: "Commercial work for brands: product, lookbooks, campaigns and social content." },
+        { title: "Commerce", desc: "Commercial work for brands: product, lookbooks, campaigns and social content." },
         { title: "Car Stories",   desc: "Owners together with their cars — in the garage, in the yard, on a favourite road. Living frames about loving your car." },
         { title: "Portraits",     desc: "Portrait sessions in the studio and on location: personal frames, portfolio and social content." },
         { title: "Pets",          desc: "Animals at home, on a walk or in the studio. A calm pace and a lot of patience." }
