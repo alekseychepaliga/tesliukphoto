@@ -416,16 +416,21 @@
     var pool = {};      /* кадры по категориям */
     function shots(cat) {
       if (pool[cat]) return pool[cat];
-      var out = [];
-      (S.projects || []).forEach(function (p) {
-        if (p.category !== cat) return;
-        p.images.forEach(function (im) { if (im.ratio === 'portrait') out.push(im.src); });
-      });
-      for (var i = out.length - 1; i > 0; i--) {      /* перемешиваем */
+
+      /* лёгкие кадры, нарезанные специально для шлейфа */
+      var out = ((S.trail || {})[cat] || []).slice();
+
+      if (!out.length) {                               /* запасной вариант */
+        (S.projects || []).forEach(function (p) {
+          if (p.category !== cat) return;
+          p.images.forEach(function (im) { if (im.ratio === 'portrait') out.push(im.src); });
+        });
+      }
+      for (var i = out.length - 1; i > 0; i--) {       /* перемешиваем */
         var j = Math.floor(Math.random() * (i + 1));
         var t = out[i]; out[i] = out[j]; out[j] = t;
       }
-      out.slice(0, 6).forEach(function (src) { new Image().src = src; });
+      out.forEach(function (src) { new Image().src = src; });
       pool[cat] = out;
       return out;
     }
@@ -479,11 +484,9 @@
       if (Math.abs(x - lastX) + Math.abs(y - lastY) < STEP) return;
       lastX = x; lastY = y;
 
-      /* держим кадр внутри блока услуг: та же формула, что в стилях */
+      /* по горизонтали держим в пределах блока, по вертикали пусть выходит */
       var w = Math.max(110, Math.min(innerWidth * 0.13, 186));
-      var h = w * 1.25;
       x = Math.max(w / 2, Math.min(box.width - w / 2, x));
-      y = Math.max(h / 2, Math.min(box.height - h / 2, y));
 
       spawn(cat, x, y);
     });

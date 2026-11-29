@@ -683,6 +683,82 @@ window.SITE = {
     }
   ],
 
+  /* Лёгкие кадры для шлейфа в блоке услуг */
+  trail: {
+    Racing: [
+      "images/trail/racing/01.webp",
+      "images/trail/racing/02.webp",
+      "images/trail/racing/03.webp",
+      "images/trail/racing/04.webp",
+      "images/trail/racing/05.webp",
+      "images/trail/racing/06.webp",
+      "images/trail/racing/07.webp",
+      "images/trail/racing/08.webp",
+      "images/trail/racing/09.webp",
+      "images/trail/racing/10.webp"
+    ],
+    Automotive: [
+      "images/trail/automotive/01.webp",
+      "images/trail/automotive/02.webp",
+      "images/trail/automotive/03.webp",
+      "images/trail/automotive/04.webp",
+      "images/trail/automotive/05.webp",
+      "images/trail/automotive/06.webp",
+      "images/trail/automotive/07.webp",
+      "images/trail/automotive/08.webp",
+      "images/trail/automotive/09.webp",
+      "images/trail/automotive/10.webp"
+    ],
+    Commerce: [
+      "images/trail/commerce/01.webp",
+      "images/trail/commerce/02.webp",
+      "images/trail/commerce/03.webp",
+      "images/trail/commerce/04.webp",
+      "images/trail/commerce/05.webp",
+      "images/trail/commerce/06.webp",
+      "images/trail/commerce/07.webp",
+      "images/trail/commerce/08.webp",
+      "images/trail/commerce/09.webp",
+      "images/trail/commerce/10.webp"
+    ],
+    CarStories: [
+      "images/trail/carstories/01.webp",
+      "images/trail/carstories/02.webp",
+      "images/trail/carstories/03.webp",
+      "images/trail/carstories/04.webp",
+      "images/trail/carstories/05.webp",
+      "images/trail/carstories/06.webp",
+      "images/trail/carstories/07.webp",
+      "images/trail/carstories/08.webp",
+      "images/trail/carstories/09.webp",
+      "images/trail/carstories/10.webp"
+    ],
+    Portraits: [
+      "images/trail/portraits/01.webp",
+      "images/trail/portraits/02.webp",
+      "images/trail/portraits/03.webp",
+      "images/trail/portraits/04.webp",
+      "images/trail/portraits/05.webp",
+      "images/trail/portraits/06.webp",
+      "images/trail/portraits/07.webp",
+      "images/trail/portraits/08.webp",
+      "images/trail/portraits/09.webp",
+      "images/trail/portraits/10.webp"
+    ],
+    Pets: [
+      "images/trail/pets/01.webp",
+      "images/trail/pets/02.webp",
+      "images/trail/pets/03.webp",
+      "images/trail/pets/04.webp",
+      "images/trail/pets/05.webp",
+      "images/trail/pets/06.webp",
+      "images/trail/pets/07.webp",
+      "images/trail/pets/08.webp",
+      "images/trail/pets/09.webp",
+      "images/trail/pets/10.webp"
+    ]
+  },
+
   /* Клиенты в бегущей строке — имена собственные, не переводятся */
   clients: [
     { name: "Chayka Drift Spot",                logo: "images/clients/chayka.svg" },

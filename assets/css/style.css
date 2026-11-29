@@ -515,7 +515,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 /* кадры, что летят за курсором */
 .srv__trail{
   position:absolute; inset:0; z-index:3;
-  pointer-events:none; overflow:hidden;
+  pointer-events:none;        /* кадры свободно выходят за верх и низ блока */
 }
 .srv__shot{
   position:absolute; display:block;
