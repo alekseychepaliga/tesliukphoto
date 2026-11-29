@@ -20,17 +20,17 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
-# тексты сайта меняются часто — тоже без долгого кеша
-[[headers]]
-  for = "/assets/js/data.js"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
-
 # стили и скрипты
 [[headers]]
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# тексты сайта меняются часто — правило ниже общего, иначе оно не сработает
+[[headers]]
+  for = "/assets/js/data.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 # фотографии не меняются — кешируем надолго
 [[headers]]
