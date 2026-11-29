@@ -32,13 +32,15 @@ window.SITE = {
      Блок раскладки шириной 100% экрана повторяется по кругу.
      --------------------------------------------------------- */
   hero: [
-    { src: "images/hero/carina.jpg",       x:  0.0, w: 20.5, t:  10.5, ratio: "4/3"  },
-    { src: "images/hero/drift-sunset.jpg", x: 23.9, w: 16.1, t:  -6.1, ratio: "3/2"  },
-    { src: "images/hero/drift-bmw.jpg",    x: 63.1, w: 26.9, t:  -0.8, ratio: "16/9" },
-    { src: "images/hero/carwash.jpg",      x: 22.5, w: 36.3, t:  31.0, ratio: "3/2"  },
-    { src: "images/hero/mechanic.jpg",     x: 63.1, w: 14.2, t:  40.2, ratio: "3/2"  },
-    { src: "images/hero/hilux.jpg",        x: 85.3, w:  8.8, t:  53.6, ratio: "3/2"  },
-    { src: "images/hero/driver.jpg",       x: 60.8, w: 21.8, t:  68.3, ratio: "3/2"  }
+    { src: "images/hero/01.webp", x:   0.5, w: 15.0, t:  10.0, ratio: "2/3" },
+    { src: "images/hero/02.webp", x:  18.0, w: 22.0, t:  -5.0, ratio: "3/2" },
+    { src: "images/hero/03.webp", x:  43.0, w: 13.0, t:   4.0, ratio: "2/3" },
+    { src: "images/hero/04.webp", x:  59.0, w: 27.0, t:  -3.0, ratio: "3/2" },
+    { src: "images/hero/05.webp", x:  20.0, w: 30.0, t:  30.0, ratio: "3/2" },
+    { src: "images/hero/06.webp", x:  53.0, w: 12.0, t:  34.0, ratio: "2/3" },
+    { src: "images/hero/07.webp", x:  68.0, w: 15.0, t:  40.0, ratio: "2/3" },
+    { src: "images/hero/08.webp", x:  86.0, w: 10.0, t:  52.0, ratio: "2/3" },
+    { src: "images/hero/09.webp", x:  58.0, w: 19.0, t:  66.0, ratio: "2/3" }
   ],
 
   /* ---------------------------------------------------------
@@ -82,7 +84,7 @@ window.SITE = {
       slug: "open-drift",
       category: "Racing",
       year: "2026",
-      cover: "images/work/racing/opendrift/12.webp",
+      cover: "images/work/racing/opendrift/16.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/racing/opendrift/01.webp", ratio: "portrait", w: 4000, h: 5266 },
