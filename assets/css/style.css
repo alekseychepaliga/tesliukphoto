@@ -488,7 +488,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 /* ============================================================
    SERVICES
    ============================================================ */
-.srv{ border-top:1px solid var(--line-soft); }
+.srv{ position:relative; border-top:1px solid var(--line-soft); }
 .srv__row{
   position:relative; isolation:isolate;
   display:grid; grid-template-columns:70px 1fr 1.3fr;
@@ -511,6 +511,23 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   transition:transform .65s var(--slow), color .5s var(--ease);
   will-change:transform;
 }
+
+/* кадры, что летят за курсором */
+.srv__trail{
+  position:absolute; inset:0; z-index:3;
+  pointer-events:none; overflow:hidden;
+}
+.srv__shot{
+  position:absolute; display:block;
+  width:clamp(110px,13vw,186px); aspect-ratio:4/5;
+  object-fit:cover;
+  transform:translate(-50%,-50%) rotate(var(--tilt,0deg)) scale(.9);
+  opacity:0;
+  transition:opacity .16s linear, transform .5s var(--slow);
+  box-shadow:0 26px 60px rgba(0,0,0,.6);
+}
+.srv__shot.is-on{ opacity:1; transform:translate(-50%,-50%) rotate(var(--tilt,0deg)) scale(1); }
+.srv__shot.is-off{ opacity:0; transform:translate(-50%,-50%) rotate(var(--tilt,0deg)) scale(1.05); }
 .srv__n{ color:var(--fg-faint); }
 .srv__t{
   font-size:clamp(22px,3.4vw,42px); font-weight:600; letter-spacing:-.04em;

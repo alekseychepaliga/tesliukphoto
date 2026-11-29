@@ -382,15 +382,116 @@
     var el = $('[data-services]');
     if (!el) return;
     var list = T('services') || [];
+    var cats = Object.keys(T('categories') || {});
     el.innerHTML = list.map(function (s, i) {
       return (
-        '<div class="srv__row reveal">' +
+        '<div class="srv__row reveal" data-cat="' + esc(cats[i] || '') + '">' +
           '<span class="mono srv__n">0' + (i + 1) + '</span>' +
           '<span class="srv__t">' + esc(s.title) + '</span>' +
           '<span class="srv__d">' + esc(s.desc) + '</span>' +
         '</div>'
       );
     }).join('');
+
+    trail(el);
+  }
+
+  /* ============================================================
+     ШЛЕЙФ: за курсором по блоку услуг летят кадры этой категории
+     ============================================================ */
+  function trail(root) {
+    if (window.matchMedia('(hover:none)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    if (root.dataset.trail) return;
+    root.dataset.trail = '1';
+
+    var STEP = 70;      /* через сколько пикселей движения ставим новый кадр */
+    var LIFE = 520;     /* сколько кадр живёт, мс */
+    var MAX  = 5;       /* сколько кадров висит одновременно */
+
+    var layer = document.createElement('div');
+    layer.className = 'srv__trail';
+    root.appendChild(layer);
+
+    var pool = {};      /* кадры по категориям */
+    function shots(cat) {
+      if (pool[cat]) return pool[cat];
+      var out = [];
+      (S.projects || []).forEach(function (p) {
+        if (p.category !== cat) return;
+        p.images.forEach(function (im) { if (im.ratio === 'portrait') out.push(im.src); });
+      });
+      for (var i = out.length - 1; i > 0; i--) {      /* перемешиваем */
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = out[i]; out[i] = out[j]; out[j] = t;
+      }
+      out.slice(0, 6).forEach(function (src) { new Image().src = src; });
+      pool[cat] = out;
+      return out;
+    }
+
+    var live = [], idx = 0, lastX = 0, lastY = 0, armed = false;
+
+    function spawn(cat, x, y) {
+      var list = shots(cat);
+      if (!list.length) return;
+
+      var img = document.createElement('img');
+      img.className = 'srv__shot';
+      img.src = list[idx++ % list.length];
+      img.alt = '';
+      img.setAttribute('aria-hidden', 'true');
+      img.style.left = x + 'px';
+      img.style.top = y + 'px';
+      img.style.setProperty('--tilt', (Math.random() * 10 - 5).toFixed(1) + 'deg');
+      layer.appendChild(img);
+      requestAnimationFrame(function () { img.classList.add('is-on'); });
+
+      live.push(img);
+      while (live.length > MAX) kill(live.shift());
+
+      setTimeout(function () {
+        var k = live.indexOf(img);
+        if (k >= 0) live.splice(k, 1);
+        kill(img);
+      }, LIFE);
+    }
+
+    function kill(img) {
+      if (!img || img.dataset.off) return;
+      img.dataset.off = '1';
+      img.classList.remove('is-on');
+      img.classList.add('is-off');
+      setTimeout(function () { if (img.parentNode) img.parentNode.removeChild(img); }, 420);
+    }
+
+    root.addEventListener('mousemove', function (e) {
+      var row = e.target.closest ? e.target.closest('.srv__row') : null;
+      if (!row) return;
+      var cat = row.getAttribute('data-cat');
+      if (!cat) return;
+
+      var box = root.getBoundingClientRect();
+      var x = e.clientX - box.left;
+      var y = e.clientY - box.top;
+
+      if (!armed) { armed = true; lastX = x; lastY = y; shots(cat); return; }
+      if (Math.abs(x - lastX) + Math.abs(y - lastY) < STEP) return;
+      lastX = x; lastY = y;
+
+      /* держим кадр внутри блока услуг: та же формула, что в стилях */
+      var w = Math.max(110, Math.min(innerWidth * 0.13, 186));
+      var h = w * 1.25;
+      x = Math.max(w / 2, Math.min(box.width - w / 2, x));
+      y = Math.max(h / 2, Math.min(box.height - h / 2, y));
+
+      spawn(cat, x, y);
+    });
+
+    root.addEventListener('mouseleave', function () {
+      armed = false;
+      live.splice(0).forEach(kill);
+    });
   }
 
   function marquee() {
