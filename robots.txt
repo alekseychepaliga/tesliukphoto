@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tesliukphoto.netlify.app/sitemap.xml
+Sitemap: https://alekseychepaliga.github.io/tesliukphoto/sitemap.xml
