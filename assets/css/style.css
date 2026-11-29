@@ -358,6 +358,13 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 .card:nth-child(even){ margin-top:clamp(0px,9vw,130px); }
 .card.is-gone{ display:none; }
 
+/* категория без съёмок */
+.grid__empty{
+  display:none; margin:clamp(30px,5vw,60px) 0 0;
+  color:var(--fg-dim);
+}
+.grid__empty.is-on{ display:block; }
+
 .frame{
   position:relative; overflow:hidden;
   background:var(--bg-2);

@@ -121,7 +121,16 @@ window.SITE = {
   ],
 
   /* Клиенты в бегущей строке — имена собственные, не переводятся */
-  clients: ["Hungaroring", "Red Bull Ring", "Porsche Club UA", "Autodrom", "RRT Racing", "Open Drift UA"],
+  clients: [
+    "Chayka Drift Spot",
+    "Homies Workshop",
+    "Auto Girls Club",
+    "Open Drift UA",
+    "UDC Ukrainian Drift Championship",
+    "Land Rover",
+    "Sarofim",
+    "Toyota"
+  ],
 
   /* ==========================================================
      ТЕКСТЫ
@@ -165,6 +174,7 @@ window.SITE = {
       },
 
       filterAll: "Усі",
+      filterEmpty: "Зйомки в цій категорії скоро зʼявляться",
       categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
 
       services: [
@@ -289,6 +299,7 @@ window.SITE = {
       },
 
       filterAll: "All",
+      filterEmpty: "Shoots in this category are coming soon",
       categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
 
       services: [

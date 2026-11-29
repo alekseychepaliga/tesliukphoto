@@ -313,8 +313,13 @@
 
     var f = $('[data-filter]');
     if (!f) return;
-    var cats = S.projects.map(function (p) { return p.category; })
-      .filter(function (v, i, a) { return a.indexOf(v) === i; });
+    /* показываем все заявленные категории, даже если съёмок в них ещё нет */
+    var dict = T('categories') || {};
+    var cats = Object.keys(dict);
+    if (!cats.length) {
+      cats = S.projects.map(function (p) { return p.category; })
+        .filter(function (v, i, a) { return a.indexOf(v) === i; });
+    }
 
     f.innerHTML =
       '<button type="button" class="is-on" data-c="*">' + esc(T('filterAll')) + '</button>' +
@@ -327,9 +332,14 @@
       var b = e.target.closest('button'); if (!b) return;
       $$('button', f).forEach(function (x) { x.classList.toggle('is-on', x === b); });
       var c = b.getAttribute('data-c');
+      var shown = 0;
       $$('.card', wrap).forEach(function (card) {
-        card.classList.toggle('is-gone', c !== '*' && card.getAttribute('data-cat') !== c);
+        var hide = c !== '*' && card.getAttribute('data-cat') !== c;
+        card.classList.toggle('is-gone', hide);
+        if (!hide) shown++;
       });
+      var note = $('[data-grid-empty]');
+      if (note) note.classList.toggle('is-on', shown === 0);
     });
   }
 
