@@ -268,7 +268,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 .fcard{
   position:absolute;
   left:calc(var(--x) * 1vw * var(--k) * var(--sp));
-  top:calc(var(--t) * 1vh);
+  top:calc(var(--t) * 1vw * var(--k));
   width:calc(var(--w) * 1vw * var(--k));
   aspect-ratio:var(--r);
   overflow:hidden; background:#121212;
@@ -371,20 +371,6 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 }
 .more.is-on{ display:block; }
 .more:hover{ background:var(--fg); color:var(--bg); border-color:var(--fg); }
-.card.is-over{ display:none; }
-
-/* «показати ще» под сеткой работ */
-.more{
-  display:none; margin:clamp(34px,5vw,64px) auto 0;
-  padding:16px 30px;
-  border:1px solid var(--line); border-radius:40px;
-  background:none; color:var(--fg);
-  font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  font-size:11px; letter-spacing:.14em; text-transform:uppercase;
-  transition:background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
-}
-.more.is-on{ display:block; }
-.more:hover{ background:var(--fg); color:var(--bg); border-color:var(--fg); }
 
 /* категория без съёмок */
 .grid__empty{
@@ -402,8 +388,6 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 .frame[data-ratio="portrait"]::before{ padding-top:125%; }   /* 4 x 5 */
 .frame[data-ratio="square"]::before{ padding-top:100%; }
 .frame[data-ratio="tall"]::before{ padding-top:156.3%; }   /* 819 x 1280 */
-/* авторская пропорция кадра: --ar задаётся в разметке */
-.frame[data-ratio="auto"]::before{ padding-top:calc(var(--ar, 1.25) * 100%); }
 /* авторская пропорция кадра: --ar задаётся в разметке */
 .frame[data-ratio="auto"]::before{ padding-top:calc(var(--ar, 1.25) * 100%); }
 
