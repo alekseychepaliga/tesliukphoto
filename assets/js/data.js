@@ -32,15 +32,15 @@ window.SITE = {
      Блок раскладки шириной 100% экрана повторяется по кругу.
      --------------------------------------------------------- */
   hero: [
-    { src: "images/hero/01.webp", x:   0.5, w: 15.0, t:  10.0, ratio: "2/3" },
-    { src: "images/hero/02.webp", x:  18.0, w: 22.0, t:  -5.0, ratio: "3/2" },
-    { src: "images/hero/03.webp", x:  43.0, w: 13.0, t:   4.0, ratio: "2/3" },
-    { src: "images/hero/04.webp", x:  59.0, w: 27.0, t:  -3.0, ratio: "3/2" },
-    { src: "images/hero/05.webp", x:  20.0, w: 30.0, t:  30.0, ratio: "3/2" },
-    { src: "images/hero/06.webp", x:  53.0, w: 12.0, t:  34.0, ratio: "2/3" },
-    { src: "images/hero/07.webp", x:  68.0, w: 15.0, t:  40.0, ratio: "2/3" },
-    { src: "images/hero/08.webp", x:  86.0, w: 10.0, t:  52.0, ratio: "2/3" },
-    { src: "images/hero/09.webp", x:  58.0, w: 19.0, t:  66.0, ratio: "2/3" }
+    { src: "images/hero/02.webp", x:   2.0, w: 22.0, t:  -4.0, ratio: "3/2" },
+    { src: "images/hero/01.webp", x:  28.0, w: 13.0, t:   2.0, ratio: "2/3" },
+    { src: "images/hero/04.webp", x:  46.0, w: 24.0, t:  -6.0, ratio: "3/2" },
+    { src: "images/hero/03.webp", x:  75.0, w: 14.0, t:   0.0, ratio: "2/3" },
+    { src: "images/hero/07.webp", x:   4.0, w: 14.0, t:  40.0, ratio: "2/3" },
+    { src: "images/hero/05.webp", x:  23.0, w: 26.0, t:  44.0, ratio: "3/2" },
+    { src: "images/hero/06.webp", x:  54.0, w: 13.0, t:  38.0, ratio: "2/3" },
+    { src: "images/hero/08.webp", x:  71.0, w: 12.0, t:  45.0, ratio: "2/3" },
+    { src: "images/hero/09.webp", x:  88.0, w: 12.0, t:  70.0, ratio: "2/3" }
   ],
 
   /* ---------------------------------------------------------

@@ -249,7 +249,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 .flow__track{
   position:absolute; top:0; left:0;
   height:100%; display:flex; width:max-content;
-  animation:flowroll 53s linear infinite;
+  animation:flowroll 45s linear infinite;
 }
 .flow__row{
   position:relative; flex:none;
