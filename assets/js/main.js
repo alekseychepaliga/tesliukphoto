@@ -102,9 +102,10 @@
     '<path d="M3 16l5-4 4 3 3-2 6 4"/></svg>';
 
   /* рамка с фиксированной пропорцией + заглушка, если файла ещё нет */
-  function frame(src, ratio, label) {
+  function frame(src, ratio, label, ar) {
     return (
-      '<div class="frame" data-ratio="' + esc(ratio || 'portrait') + '">' +
+      '<div class="frame" data-ratio="' + esc(ratio || 'portrait') + '"' +
+        (ar ? ' style="--ar:' + ar.toFixed(4) + '"' : '') + '>' +
         '<img src="' + esc(src) + '" alt="' + esc(label || '') + '" loading="lazy" decoding="async">' +
         '<div class="ph">' + PH_ICON + '<span>' + esc(label || 'photo') + '</span></div>' +
       '</div>'
@@ -311,6 +312,35 @@
 
     watchImages(wrap);
 
+    /* на главной сразу показываем первые STEP проектов, остальные — по кнопке */
+    var STEP = 12;
+    var limit = STEP;
+    var more = $('[data-more]');
+
+    function applyLimit() {
+      var n = 0;
+      $$('.card', wrap).forEach(function (card) {
+        if (card.classList.contains('is-gone')) { card.classList.remove('is-over'); return; }
+        n++;
+        card.classList.toggle('is-over', n > limit);
+      });
+      if (more) more.classList.toggle('is-on', n > limit);
+      return n;
+    }
+
+    if (more && !more.dataset.bound) {
+      more.dataset.bound = '1';
+      more.addEventListener('click', function () {
+        limit += STEP;
+        applyLimit();
+        reveal();
+        $$('.card', wrap).forEach(function (el) {
+          if (el.getBoundingClientRect().top < innerHeight) el.classList.add('is-in');
+        });
+      });
+    }
+    applyLimit();
+
     var f = $('[data-filter]');
     if (!f) return;
     /* показываем все заявленные категории, даже если съёмок в них ещё нет */
@@ -338,6 +368,8 @@
         card.classList.toggle('is-gone', hide);
         if (!hide) shown++;
       });
+      limit = STEP;
+      applyLimit();
       var note = $('[data-grid-empty]');
       if (note) note.classList.toggle('is-on', shown === 0);
     });
@@ -435,14 +467,20 @@
     document.title = pText(p.slug, 'title') + ' — ' + S.name;
 
     $('[data-p-title]').textContent = pText(p.slug, 'title');
-    $('[data-p-intro]').textContent = pText(p.slug, 'intro');
+
+    /* вступление показываем, только если оно написано */
+    var intro = pText(p.slug, 'intro') || '';
+    var introEl = $('[data-p-intro]');
+    introEl.textContent = intro;
+    var introSec = introEl.closest('.proj__intro');
+    if (introSec) introSec.style.display = intro ? '' : 'none';
 
     $('[data-p-meta]').innerHTML = [
       [T('meta.category'), T('categories.' + p.category) || p.category],
       [T('meta.year'),     p.year],
       [T('meta.location'), pText(p.slug, 'location')],
       [T('meta.frames'),   String(p.images.length)]
-    ].map(function (r) {
+    ].filter(function (r) { return r[1]; }).map(function (r) {
       return '<div><span class="mono">' + esc(r[0]) + '</span><b>' + esc(r[1]) + '</b></div>';
     }).join('');
 
@@ -451,9 +489,11 @@
       var off = '';
       if (im.ratio === 'portrait') { off = (vIdx % 2) ? ' is-offset' : ''; vIdx++; }
       else { vIdx = 0; }
+      /* показываем кадр в авторской пропорции, если известны его размеры */
+      var ar = (im.w && im.h) ? (im.h / im.w) : 0;
       return (
         '<figure class="shot reveal' + off + '" data-ratio="' + esc(im.ratio) + '">' +
-          frame(im.src, im.ratio, pText(p.slug, 'title')) +
+          frame(im.src, ar ? 'auto' : im.ratio, pText(p.slug, 'title'), ar) +
           (caps[i] ? '<figcaption class="mono">' + esc(caps[i]) + '</figcaption>' : '') +
         '</figure>'
       );
