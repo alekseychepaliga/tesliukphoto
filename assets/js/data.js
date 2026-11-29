@@ -51,7 +51,7 @@ window.SITE = {
       slug: "drift-mykolaiv",
       category: "Racing",
       year: "2025",
-      cover: "images/work/racing/drift-mykolai-v/02.webp",
+      cover: "images/work/racing/drift-mykolai-v/05.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/racing/drift-mykolai-v/01.webp", ratio: "landscape", w: 6000, h: 4000 },
@@ -82,7 +82,7 @@ window.SITE = {
       slug: "open-drift",
       category: "Racing",
       year: "2026",
-      cover: "images/work/racing/opendrift/01.webp",
+      cover: "images/work/racing/opendrift/12.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/racing/opendrift/01.webp", ratio: "portrait", w: 4000, h: 5266 },
@@ -144,7 +144,7 @@ window.SITE = {
       slug: "car-aestetic",
       category: "Automotive",
       year: "2026",
-      cover: "images/work/automotive/car-aestetic/01.webp",
+      cover: "images/work/automotive/car-aestetic/06.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/automotive/car-aestetic/01.webp", ratio: "portrait", w: 3883, h: 5824 },
@@ -193,7 +193,7 @@ window.SITE = {
       slug: "barbershop-stories",
       category: "Commerce",
       year: "2026",
-      cover: "images/work/commerce/barbershop-stories/01.webp",
+      cover: "images/work/commerce/barbershop-stories/07.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/barbershop-stories/01.webp", ratio: "portrait", w: 4000, h: 6000 },
@@ -210,7 +210,7 @@ window.SITE = {
       slug: "circus-shoots",
       category: "Commerce",
       year: "2026",
-      cover: "images/work/commerce/circus-shoots/02.webp",
+      cover: "images/work/commerce/circus-shoots/21.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/circus-shoots/01.webp", ratio: "landscape", w: 5573, h: 4000 },
@@ -240,7 +240,7 @@ window.SITE = {
       slug: "homies-workshop",
       category: "Commerce",
       year: "2025",
-      cover: "images/work/commerce/homies-workshop/01.webp",
+      cover: "images/work/commerce/homies-workshop/06.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/homies-workshop/01.webp", ratio: "portrait", w: 4000, h: 6000 },
@@ -281,7 +281,7 @@ window.SITE = {
       slug: "range-rover",
       category: "Commerce",
       year: "2026",
-      cover: "images/work/commerce/range-rover/01.webp",
+      cover: "images/work/commerce/range-rover/11.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/range-rover/01.webp", ratio: "landscape", w: 6000, h: 4000 },
@@ -301,7 +301,7 @@ window.SITE = {
       slug: "toyota-hilux",
       category: "Commerce",
       year: "2026",
-      cover: "images/work/commerce/toyota-hilux/04.webp",
+      cover: "images/work/commerce/toyota-hilux/05.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/toyota-hilux/01.webp", ratio: "landscape", w: 6000, h: 4000 },
@@ -319,7 +319,7 @@ window.SITE = {
       slug: "toyota-yaris",
       category: "Commerce",
       year: "2026",
-      cover: "images/work/commerce/toyota-yaris/01.webp",
+      cover: "images/work/commerce/toyota-yaris/13.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/toyota-yaris/01.webp", ratio: "portrait", w: 3716, h: 5574 },
@@ -358,7 +358,7 @@ window.SITE = {
       slug: "oleksii-carburetors",
       category: "CarStories",
       year: "2026",
-      cover: "images/work/carstories/oleksii-carburtors/01.webp",
+      cover: "images/work/carstories/oleksii-carburtors/02.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/carstories/oleksii-carburtors/01.webp", ratio: "portrait", w: 4000, h: 5728 },
@@ -384,7 +384,7 @@ window.SITE = {
       slug: "olga-carina-aa60",
       category: "CarStories",
       year: "2026",
-      cover: "images/work/carstories/olga-carina-aa60/01.webp",
+      cover: "images/work/carstories/olga-carina-aa60/05.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/carstories/olga-carina-aa60/01.webp", ratio: "portrait", w: 4000, h: 6000 },
@@ -408,7 +408,7 @@ window.SITE = {
       slug: "touge-jdm-garage",
       category: "CarStories",
       year: "2026",
-      cover: "images/work/carstories/touge-jdm-garage/01.webp",
+      cover: "images/work/carstories/touge-jdm-garage/07.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/carstories/touge-jdm-garage/01.webp", ratio: "portrait", w: 3748, h: 5324 },
@@ -438,7 +438,7 @@ window.SITE = {
       slug: "toyota-mark-ii",
       category: "CarStories",
       year: "2026",
-      cover: "images/work/carstories/toyota-mark-ii/02.webp",
+      cover: "images/work/carstories/toyota-mark-ii/13.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/carstories/toyota-mark-ii/01.webp", ratio: "landscape", w: 6000, h: 4000 },
@@ -485,7 +485,7 @@ window.SITE = {
       slug: "vlad-pt-2",
       category: "CarStories",
       year: "2026",
-      cover: "images/work/carstories/vlad-pt-2/01.webp",
+      cover: "images/work/carstories/vlad-pt-2/19.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/carstories/vlad-pt-2/01.webp", ratio: "portrait", w: 3855, h: 5660 },
@@ -515,7 +515,7 @@ window.SITE = {
       slug: "lera",
       category: "Portraits",
       year: "2025",
-      cover: "images/work/portraits/lera/01.webp",
+      cover: "images/work/portraits/lera/06.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/portraits/lera/01.webp", ratio: "portrait", w: 4000, h: 6000 },
@@ -543,7 +543,7 @@ window.SITE = {
       slug: "attic-memories",
       category: "Portraits",
       year: "2025",
-      cover: "images/work/portraits/memoru-na-horyshchi/01.webp",
+      cover: "images/work/portraits/memoru-na-horyshchi/15.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/portraits/memoru-na-horyshchi/01.webp", ratio: "portrait", w: 3086, h: 3909 },
@@ -568,7 +568,7 @@ window.SITE = {
       slug: "mens-portrait",
       category: "Portraits",
       year: "2025",
-      cover: "images/work/portraits/mens-portret/01.webp",
+      cover: "images/work/portraits/mens-portret/04.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/portraits/mens-portret/01.webp", ratio: "portrait", w: 2979, h: 3724 },
@@ -626,7 +626,7 @@ window.SITE = {
       slug: "orangery",
       category: "Portraits",
       year: "2025",
-      cover: "images/work/portraits/niha-ne-pamiataiu-iak-zvaty/01.webp",
+      cover: "images/work/portraits/niha-ne-pamiataiu-iak-zvaty/03.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/portraits/niha-ne-pamiataiu-iak-zvaty/01.webp", ratio: "portrait", w: 4000, h: 6000 },
@@ -643,7 +643,7 @@ window.SITE = {
       slug: "vahan-avakian",
       category: "Portraits",
       year: "2025",
-      cover: "images/work/portraits/vahan-avakian/01.webp",
+      cover: "images/work/portraits/vahan-avakian/04.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/portraits/vahan-avakian/01.webp", ratio: "portrait", w: 3105, h: 3831 },
@@ -658,7 +658,7 @@ window.SITE = {
       slug: "cats-and-dogs",
       category: "Pets",
       year: "2026",
-      cover: "images/work/pets/cats-and-dogs/01.webp",
+      cover: "images/work/pets/cats-and-dogs/09.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/pets/cats-and-dogs/01.webp", ratio: "portrait", w: 3596, h: 5162 },
