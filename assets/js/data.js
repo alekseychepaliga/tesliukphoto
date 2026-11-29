@@ -145,18 +145,18 @@ window.SITE = {
 
       hero: {
         role: "Фотографка",
-        tagline: "Racing · Automotive · Auto Commerce · Car Stories",
+        tagline: "Racing · Automotive · Commerce · Car Stories · Portraits · Pets",
         based: "База — Одеса",
         available: "Працюю по всьому світу",
         scroll: "Гортай",
-        tags: ["01 — Racing", "02 — Automotive", "03 — Auto Commerce", "04 — Car Stories"]
+        tags: ["01 — Racing", "02 — Automotive", "03 — Auto Commerce", "04 — Car Stories", "05 — Portraits", "06 — Pets"]
       },
 
       sections: {
         selectedWork: "Вибрані роботи",
         whatIShoot:   "Що я знімаю",
         services:     "Послуги",
-        servicesNum:  "01 — 04",
+        servicesNum:  "01 — 06",
         about:        "Про мене",
         aboutSub:     "Тетяна Теслюк — фотографка",
         intro:        "Вступ",
@@ -165,13 +165,15 @@ window.SITE = {
       },
 
       filterAll: "Усі",
-      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories" },
+      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
 
       services: [
         { title: "Racing",        desc: "Трек, піт-лейн, падок. Репортаж з гоночного вікенду та зйомка для команд і спонсорів." },
         { title: "Automotive",    desc: "Статика і ролінг-шоти. Зйомка автомобілів для дилерів, тюнінг-ательє та приватних власників." },
         { title: "Auto Commerce", desc: "Комерційна зйомка для брендів: предметка, лукбуки, рекламні кампанії та контент для соцмереж." },
-        { title: "Car Stories", desc: "Зйомка власників разом з їхніми машинами — в гаражі, у дворі, на улюбленій дорозі. Живі кадри про те, як люблять своє авто." }
+        { title: "Car Stories",   desc: "Зйомка власників разом з їхніми машинами — в гаражі, у дворі, на улюбленій дорозі. Живі кадри про те, як люблять своє авто." },
+        { title: "Portraits",     desc: "Портретна зйомка в студії та на локації: особисті кадри, портфоліо й контент для соцмереж." },
+        { title: "Pets",          desc: "Зйомка тварин — удома, на прогулянці чи в студії. Спокійний темп і багато терпіння." }
       ],
 
       bio: [
@@ -267,18 +269,18 @@ window.SITE = {
 
       hero: {
         role: "Photographer",
-        tagline: "Racing · Automotive · Auto Commerce · Car Stories",
+        tagline: "Racing · Automotive · Commerce · Car Stories · Portraits · Pets",
         based: "Based in Odesa",
         available: "Available worldwide",
         scroll: "Scroll",
-        tags: ["01 — Racing", "02 — Automotive", "03 — Auto Commerce", "04 — Car Stories"]
+        tags: ["01 — Racing", "02 — Automotive", "03 — Auto Commerce", "04 — Car Stories", "05 — Portraits", "06 — Pets"]
       },
 
       sections: {
         selectedWork: "Selected Work",
         whatIShoot:   "What I shoot",
         services:     "Services",
-        servicesNum:  "01 — 04",
+        servicesNum:  "01 — 06",
         about:        "About",
         aboutSub:     "Tetiana Tesliuk — Photographer",
         intro:        "Intro",
@@ -287,13 +289,15 @@ window.SITE = {
       },
 
       filterAll: "All",
-      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories" },
+      categories: { Racing: "Racing", Automotive: "Automotive", Commerce: "Auto Commerce", CarStories: "Car Stories", Portraits: "Portraits", Pets: "Pets" },
 
       services: [
         { title: "Racing",     desc: "Track, pit lane, paddock. Race-weekend reportage and shoots for teams and sponsors." },
         { title: "Automotive", desc: "Static and rolling shots. Cars for dealers, tuning shops and private owners." },
         { title: "Auto Commerce", desc: "Commercial work for brands: product, lookbooks, campaigns and social content." },
-        { title: "Car Stories", desc: "Owners together with their cars — in the garage, in the yard, on a favourite road. Living frames about loving your car." }
+        { title: "Car Stories",   desc: "Owners together with their cars — in the garage, in the yard, on a favourite road. Living frames about loving your car." },
+        { title: "Portraits",     desc: "Portrait sessions in the studio and on location: personal frames, portfolio and social content." },
+        { title: "Pets",          desc: "Animals at home, on a walk or in the studio. A calm pace and a lot of patience." }
       ],
 
       bio: [

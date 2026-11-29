@@ -143,7 +143,10 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 }
 .hdr.is-hidden{ transform:translateY(-110%); }
 .hdr__logo{
-  font-size:14px; font-weight:600; letter-spacing:.02em;
+  display:block; flex:none; line-height:0;
+}
+.hdr__logo img{
+  display:block; width:118px; height:auto;
 }
 .hdr__nav{ display:flex; gap:28px; }
 .hdr__nav a{ font-size:13px; letter-spacing:-.005em; color:var(--fg); }
@@ -593,6 +596,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   .hdr__nav{ display:none; }
   .hdr__right{ display:none; }
   .hdr__m{ display:flex; }
+  .hdr__logo img{ width:100px; }
   /* на телефоне та же раскладка, но крупнее — иначе кадры нечитаемы */
   .hero__flow{ --k:2.3; }
   .hero__spacer{ order:0; }
