@@ -549,7 +549,7 @@ window.SITE = {
       ratio: "portrait",
       images: [
         { src: "images/work/portraits/memoru-na-horyshchi/01.webp", ratio: "portrait", w: 3086, h: 3909 },
-        { src: "images/work/portraits/memoru-na-horyshchi/02.webp", ratio: "portrait", w: 2746, h: 3861 },
+        { src: "images/work/portraits/memoru-na-horyshchi/02.webp", ratio: "portrait", w: 4000, h: 6000 },
         { src: "images/work/portraits/memoru-na-horyshchi/03.webp", ratio: "portrait", w: 3930, h: 5895 },
         { src: "images/work/portraits/memoru-na-horyshchi/04.webp", ratio: "portrait", w: 4000, h: 6000 },
         { src: "images/work/portraits/memoru-na-horyshchi/05.webp", ratio: "portrait", w: 3835, h: 5757 },
@@ -841,7 +841,7 @@ window.SITE = {
 
       projects: {
         "drift-mykolaiv": {
-          title: "Drift Миколаїв",
+          title: "Race of Masters",
           location: "Миколаїв",
           intro: "Чорно-білий репортаж з миколаївського етапу: дим, фари крізь нього і глядачі впритул до огорожі.",
           captions: []
@@ -901,15 +901,15 @@ window.SITE = {
           captions: []
         },
         "oleksii-carburetors": {
-          title: "Олексій Carburetors",
+          title: "Legend of the Southern Palmyra",
           location: "",
           intro: "Майстер, який усе життя працює з карбюраторами. Його майстерня, його руки і світло з-під стелі.",
           captions: []
         },
         "olga-carina-aa60": {
-          title: "Ольга і Carina AA60",
+          title: "Carina AA60",
           location: "",
-          intro: "Ольга і її біла Carina AA60 у степу на заході сонця.",
+          intro: "Біла Carina AA60 у степу на заході сонця.",
           captions: []
         },
         "touge-jdm-garage": {
@@ -925,7 +925,7 @@ window.SITE = {
           captions: []
         },
         "vlad-2107": {
-          title: "Влад і 2107",
+          title: "2107",
           location: "",
           intro: "Чорно-біла історія про сімку: кермо, руки і степ за лобовим склом.",
           captions: []
@@ -937,13 +937,13 @@ window.SITE = {
           captions: []
         },
         "lera": {
-          title: "Лєра",
+          title: "Pregnancy stories",
           location: "",
           intro: "Домашня зйомка в теплому світлі: плед, рожевий трикотаж і спокій без поз.",
           captions: []
         },
         "attic-memories": {
-          title: "Спогади на горищі",
+          title: "Memories",
           location: "",
           intro: "Дідусь і онук на горищі, чорно-білим. Знімала не портрет, а те, як вони дивляться одне на одного.",
           captions: []
@@ -1063,7 +1063,7 @@ window.SITE = {
 
       projects: {
         "drift-mykolaiv": {
-          title: "Drift Mykolaiv",
+          title: "Race of Masters",
           location: "Mykolaiv",
           intro: "A black-and-white report from the Mykolaiv round: smoke, headlights through it and spectators right up against the fence.",
           captions: []
@@ -1123,15 +1123,15 @@ window.SITE = {
           captions: []
         },
         "oleksii-carburetors": {
-          title: "Oleksii Carburetors",
+          title: "Legend of the Southern Palmyra",
           location: "",
           intro: "A master who has spent his life with carburettors. His workshop, his hands and the light under his ceiling.",
           captions: []
         },
         "olga-carina-aa60": {
-          title: "Olga & Carina AA60",
+          title: "Carina AA60",
           location: "",
-          intro: "Olga and her white Carina AA60 in the steppe at sunset.",
+          intro: "A white Carina AA60 in the steppe at sunset.",
           captions: []
         },
         "touge-jdm-garage": {
@@ -1147,7 +1147,7 @@ window.SITE = {
           captions: []
         },
         "vlad-2107": {
-          title: "Vlad & 2107",
+          title: "2107",
           location: "",
           intro: "A black-and-white story about a 2107: the wheel, the hands and the steppe through the windscreen.",
           captions: []
@@ -1159,13 +1159,13 @@ window.SITE = {
           captions: []
         },
         "lera": {
-          title: "Lera",
+          title: "Pregnancy stories",
           location: "",
           intro: "A shoot at home in warm light: a blanket, pink knitwear and calm without posing.",
           captions: []
         },
         "attic-memories": {
-          title: "Memories in the Attic",
+          title: "Memories",
           location: "",
           intro: "A grandfather and grandson in the attic, in black and white. Not a portrait so much as the way they look at each other.",
           captions: []
