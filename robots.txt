@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alekseychepaliga.github.io/tesliukphoto/sitemap.xml
+Sitemap: https://teslook.com.ua/sitemap.xml
