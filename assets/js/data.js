@@ -150,10 +150,8 @@ window.SITE = {
       ratio: "portrait",
       images: [
         { src: "images/work/automotive/car-aestetic/01.webp", ratio: "portrait", w: 3883, h: 5824 },
-        { src: "images/work/automotive/car-aestetic/02.webp", ratio: "portrait", w: 3968, h: 5343 },
         { src: "images/work/automotive/car-aestetic/03.webp", ratio: "portrait", w: 3935, h: 5911 },
         { src: "images/work/automotive/car-aestetic/04.webp", ratio: "portrait", w: 3935, h: 5467 },
-        { src: "images/work/automotive/car-aestetic/05.webp", ratio: "portrait", w: 4000, h: 6000 },
         { src: "images/work/automotive/car-aestetic/06.webp", ratio: "portrait", w: 3763, h: 5645 },
         { src: "images/work/automotive/car-aestetic/07.webp", ratio: "portrait", w: 3647, h: 5363 },
         { src: "images/work/automotive/car-aestetic/08.webp", ratio: "portrait", w: 4000, h: 5473 },
@@ -701,10 +699,8 @@ window.SITE = {
     ],
     Automotive: [
       "images/trail/automotive/01.webp",
-      "images/trail/automotive/02.webp",
       "images/trail/automotive/03.webp",
       "images/trail/automotive/04.webp",
-      "images/trail/automotive/05.webp",
       "images/trail/automotive/06.webp",
       "images/trail/automotive/07.webp",
       "images/trail/automotive/08.webp",
