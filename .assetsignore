@@ -1,0 +1,8 @@
+# Службові файли — не потрібні відвідувачам сайта
+wrangler.toml
+.assetsignore
+.gitignore
+.nojekyll
+README.md
+netlify.toml
+CNAME

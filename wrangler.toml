@@ -1,0 +1,10 @@
+# Налаштування для Cloudflare (Workers зі статичними файлами).
+# Збирати нема чого — сайт віддається як є, з кореня репозиторію.
+
+name = "tesliukphoto"
+compatibility_date = "2026-12-03"
+
+[assets]
+directory = "./"
+# сторінка «не знайдено» в стилі сайта
+not_found_handling = "404-page"
