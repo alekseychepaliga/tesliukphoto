@@ -10,5 +10,3 @@ wrangler.toml
 .gitignore
 .nojekyll
 README.md
-netlify.toml
-CNAME
