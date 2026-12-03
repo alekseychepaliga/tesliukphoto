@@ -8,3 +8,7 @@ compatibility_date = "2026-12-03"
 directory = "./"
 # сторінка «не знайдено» в стилі сайта
 not_found_handling = "404-page"
+# віддаємо адреси як є, разом з .html — так само, як робив GitHub Pages.
+# Інакше Cloudflare перекидав би /about.html на /about, і кожне
+# посилання на сайті коштувало б зайвий перехід.
+html_handling = "none"

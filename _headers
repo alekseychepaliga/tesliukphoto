@@ -1,4 +1,5 @@
-# Заголовки для Cloudflare Pages. Порядок важен: более точное правило — ниже.
+# Заголовки для Cloudflare. Правила не перекривають одне одного:
+# якщо шлях підходить під два правила, Cloudflare склеює їх значення.
 
 /*
   X-Content-Type-Options: nosniff
@@ -6,19 +7,23 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
 
-# фотографии не меняются — кешируем надолго
+# фотографії не змінюються — кешуємо надовго
 /images/*
   Cache-Control: public, max-age=31536000, immutable
 
-# стили и скрипты
-/assets/*
+# стилі та шрифти
+/assets/css/*
   Cache-Control: public, max-age=86400
 
-# тексты и структура сайта меняются часто
+# код сайта
+/assets/js/main.js
+  Cache-Control: public, max-age=86400
+
+# тексти й структура сайта змінюються часто — завжди свіжі
 /assets/js/data.js
   Cache-Control: public, max-age=0, must-revalidate
 
-# html всегда свежий, иначе правки не доедут до посетителя
+# html теж завжди свіжий, інакше правки не доїдуть до відвідувача
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
 
