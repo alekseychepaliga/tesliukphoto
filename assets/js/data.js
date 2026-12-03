@@ -787,17 +787,17 @@ window.SITE = {
       label: "UA",
 
       titles: {
-        index:   "Teslook Tetiana — фотографка · перегони, автомобілі, комерція",
+        index:   "Teslook Tetiana — Photographer · перегони, автомобілі, комерція",
         about:   "Про мене — Teslook Tetiana",
         contact: "Контакти — Teslook Tetiana",
         project: "Проєкт — Teslook Tetiana"
       },
-      description: "Фотографка Тетяна Teslook. Перегони, автомобільна та комерційна зйомка.",
+      description: "Photographer Тетяна Teslook. Перегони, автомобільна та комерційна зйомка.",
 
       nav: { work: "Роботи", about: "Про мене", contact: "Контакти", talk: "Напишіть мені" },
 
       hero: {
-        role: "Фотографка",
+        role: "Photographer",
         tagline: "Racing · Automotive · Commerce · Car Stories · Portraits · Pets",
         based: "База — Одеса",
         available: "Працюю по всьому світу",
@@ -811,7 +811,7 @@ window.SITE = {
         services:     "Послуги",
         servicesNum:  "01 — 06",
         about:        "Про мене",
-        aboutSub:     "Тетяна Teslook — фотографка",
+        aboutSub:     "Тетяна Teslook — Photographer",
         intro:        "Вступ",
         nextProject:  "Наступний проєкт",
         contact:      "Контакти"
