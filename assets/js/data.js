@@ -60,7 +60,7 @@ window.SITE = {
       slug: "drift-mykolaiv",
       category: "Racing",
       year: "2025",
-      cover: "images/work/racing/drift-mykolai-v/05.webp",
+      cover: "images/work/racing/drift-mykolai-v/04.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/racing/drift-mykolai-v/01.webp", ratio: "landscape", w: 6000, h: 4000 },
@@ -326,7 +326,7 @@ window.SITE = {
       slug: "toyota-yaris",
       category: "Commerce",
       year: "2026",
-      cover: "images/work/commerce/toyota-yaris/13.webp",
+      cover: "images/work/commerce/toyota-yaris/09.webp",
       ratio: "portrait",
       images: [
         { src: "images/work/commerce/toyota-yaris/01.webp", ratio: "portrait", w: 3716, h: 5574 },
