@@ -32,15 +32,22 @@ window.SITE = {
      Блок раскладки шириной 100% экрана повторяется по кругу.
      --------------------------------------------------------- */
   hero: [
-    { src: "images/hero/02.webp", x:   2.0, w: 22.0, t: -2.50, ratio: "3/2" },
-    { src: "images/hero/01.webp", x:  28.0, w: 13.0, t:  1.25, ratio: "2/3" },
-    { src: "images/hero/04.webp", x:  46.0, w: 24.0, t: -3.75, ratio: "3/2" },
-    { src: "images/hero/03.webp", x:  75.0, w: 14.0, t:  0.00, ratio: "2/3" },
-    { src: "images/hero/07.webp", x:   4.0, w: 14.0, t: 25.00, ratio: "2/3" },
-    { src: "images/hero/05.webp", x:  23.0, w: 26.0, t: 27.50, ratio: "3/2" },
-    { src: "images/hero/06.webp", x:  54.0, w: 13.0, t: 23.75, ratio: "2/3" },
-    { src: "images/hero/08.webp", x:  71.0, w: 12.0, t: 28.12, ratio: "2/3" },
-    { src: "images/hero/09.webp", x:  88.0, w: 12.0, t: 43.75, ratio: "2/3" }
+    /* блок повторяется по кругу; x и t — в условных единицах раскладки */
+    { src: "images/hero/02.webp", x:  1.20, w: 22.0, t: -2.50, ratio: "3/2" },
+    { src: "images/hero/01.webp", x: 16.80, w: 13.0, t:  1.25, ratio: "2/3" },
+    { src: "images/hero/04.webp", x: 27.60, w: 24.0, t: -3.75, ratio: "3/2" },
+    { src: "images/hero/03.webp", x: 45.00, w: 14.0, t:  0.00, ratio: "2/3" },
+    { src: "images/hero/07.webp", x:  2.40, w: 14.0, t: 25.00, ratio: "2/3" },
+    { src: "images/hero/05.webp", x: 13.80, w: 26.0, t: 27.50, ratio: "3/2" },
+    { src: "images/hero/06.webp", x: 32.40, w: 13.0, t: 23.75, ratio: "2/3" },
+    { src: "images/hero/08.webp", x: 42.60, w: 12.0, t: 28.12, ratio: "2/3" },
+    { src: "images/hero/09.webp", x: 52.80, w: 12.0, t: 43.75, ratio: "2/3" },
+    { src: "images/hero/13.webp", x: 61.11, w: 14.0, t: 26.00, ratio: "3/2" },
+    { src: "images/hero/10.webp", x: 62.22, w: 22.0, t: -2.50, ratio: "3/2" },
+    { src: "images/hero/14.webp", x: 71.67, w: 26.0, t: 27.50, ratio: "3/2" },
+    { src: "images/hero/11.webp", x: 77.22, w: 13.0, t:  1.25, ratio: "2/3" },
+    { src: "images/hero/12.webp", x: 86.67, w: 22.0, t: -3.75, ratio: "3/2" },
+    { src: "images/hero/15.webp", x: 88.89, w: 13.0, t: 23.75, ratio: "2/3" }
   ],
 
   /* ---------------------------------------------------------

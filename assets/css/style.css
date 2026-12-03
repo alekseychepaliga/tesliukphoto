@@ -242,14 +242,14 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 /* ---- плывущий коллаж на первом экране ---- */
 .hero__flow{
   --k:1;                      /* множитель масштаба раскладки */
-  --sp:1.08;                  /* множитель промежутков между кадрами */
+  --sp:1.80;                  /* ширина повторяющегося блока: 15 кадров вместо 9 */
   position:absolute; inset:0; z-index:1;
   overflow:hidden; pointer-events:none;
 }
 .flow__track{
   position:absolute; top:0; left:0;
   height:100%; display:flex; width:max-content;
-  animation:flowroll 45s linear infinite;
+  animation:flowroll 75s linear infinite;
 }
 .flow__row{
   position:relative; flex:none;
