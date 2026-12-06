@@ -183,6 +183,52 @@
   }
 
   /* ============================================================
+     ЦВЕТ НА СЕНСОРНОМ ЭКРАНЕ: наведения нет, поэтому обложка
+     оживает, когда целиком поместилась в экран, и гаснет,
+     когда уходит за край. Кадры первого экрана — по касанию.
+     ============================================================ */
+  var litIO = null;
+  function touchLit() {
+    if (!window.matchMedia('(hover:none)').matches) return;
+
+    /* обложки серий и портрет: цвет, пока кадр виден целиком */
+    if (litIO) litIO.disconnect();
+    var steps = [];
+    for (var i = 0; i <= 20; i++) steps.push(i / 20);
+
+    litIO = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var r = e.boundingClientRect;
+        var whole = e.intersectionRatio >= 0.98 ||
+          (r.height >= innerHeight && r.top <= 0 && r.bottom >= innerHeight);
+        var card = e.target.closest('.card') || e.target;
+        card.classList.toggle('is-lit', whole);
+      });
+    }, { threshold: steps });
+
+    $$('.card .frame, .frame--color').forEach(function (el) { litIO.observe(el); });
+
+    /* первый экран: кадры едут вбок, поэтому там — палец */
+    if (document.body.dataset.touchLit) return;
+    document.body.dataset.touchLit = '1';
+
+    var held = null;
+    function off() {
+      if (held) held.classList.remove('is-lit');
+      held = null;
+    }
+    document.addEventListener('touchstart', function (e) {
+      off();
+      var t = e.target && e.target.closest && e.target.closest('.fcard');
+      if (!t) return;
+      t.classList.add('is-lit');
+      held = t;
+    }, { passive: true });
+    document.addEventListener('touchend', off, { passive: true });
+    document.addEventListener('touchcancel', off, { passive: true });
+  }
+
+  /* ============================================================
      HEADER / MENU
      ============================================================ */
   function header() {
@@ -337,6 +383,7 @@
         $$('.card', wrap).forEach(function (el) {
           if (el.getBoundingClientRect().top < innerHeight) el.classList.add('is-in');
         });
+        touchLit();   /* подключаем к эффекту только что открытые серии */
       });
     }
     applyLimit();
@@ -372,6 +419,7 @@
       applyLimit();
       var note = $('[data-grid-empty]');
       if (note) note.classList.toggle('is-on', shown === 0);
+      touchLit();   /* состав списка изменился — пересобираем наблюдение */
     });
   }
 
@@ -668,6 +716,7 @@
     project();
     form();
     reveal();
+    touchLit();
     $$('.reveal').forEach(function (el) {
       if (el.getBoundingClientRect().top < innerHeight) el.classList.add('is-in');
     });

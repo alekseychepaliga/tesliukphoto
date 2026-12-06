@@ -403,6 +403,8 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   filter:grayscale(1) contrast(1.04);
 }
 .card:hover .frame img{ transform:scale(1.05); filter:grayscale(0) contrast(1.02); }
+/* на телефоне наведения нет — то же самое по касанию пальцем */
+.card.is-lit .frame img{ transform:scale(1.05); filter:grayscale(0) contrast(1.02); }
 
 /* галерея проекта: кадры сразу в цвете */
 .shot .frame img{ filter:none; }
@@ -413,6 +415,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   transition:filter .8s var(--ease), transform 1.2s var(--slow);
 }
 .frame--color:hover img{ filter:grayscale(0) contrast(1); transform:scale(1.03); }
+.frame--color.is-lit img{ filter:grayscale(0) contrast(1); transform:scale(1.03); }
 
 /* reveal curtain */
 .frame::after{
