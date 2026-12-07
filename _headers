@@ -11,13 +11,15 @@
 /images/*
   Cache-Control: public, max-age=31536000, immutable
 
-# стилі та шрифти
+# стилі та код: браузер щоразу перепитує сервер, і той відповідає
+# 304, якщо файл не змінився. Інакше правки не доїжджають до тих,
+# хто вже був на сайті, — браузер добу тримає стару копію.
 /assets/css/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
 
 # код сайта
 /assets/js/main.js
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
 
 # тексти й структура сайта змінюються часто — завжди свіжі
 /assets/js/data.js
